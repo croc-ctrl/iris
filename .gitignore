@@ -1,0 +1,52 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML models and generated artifacts
+.cache/
+artifacts/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Local experimental data
+data/
+
+# Secrets and sensitive configuration
+.env
+.env.*
+!.env.example
+configs/local.*
+
+# VS Code (allow shared configurations)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
