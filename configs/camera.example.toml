@@ -1,0 +1,8 @@
+# Copy to configs/local.camera.toml and fill in your local settings.
+# Supply the password via IRIS_CAMERA_PASSWORD or the hidden preview prompt.
+host = "camera-host.example"
+username = "camera-user"
+port = 554
+stream = "main" # "main" or "sub"
+open_timeout_ms = 5000
+read_timeout_ms = 5000

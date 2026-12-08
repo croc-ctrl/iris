@@ -50,3 +50,6 @@ configs/local.*
 
 # Logs
 *.log
+
+# Temporary files
+tmp/
